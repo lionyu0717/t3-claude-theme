@@ -4,7 +4,7 @@
 
 把 **Claude Code 老桌面版** 的温暖感觉带回 T3 Code。
 
-Claude 改版之后，很多人怀念原来那种暖色调、纸一样质感的使用体验——这个主题就是照着老版本复刻的：暖纸底色、衬线正文、圆润的输入框，还有一只更活泼的像素小 Clawd，趴在输入框上方陪你工作（待机、张望、思考、跳舞、招手、撒花，还会沿着输入框巡逻）。
+Claude 改版之后，很多人怀念原来那种暖色调、纸一样质感的使用体验——这个主题就是照着老版本复刻的：暖纸底色、衬线正文、圆润的输入框，还有一只像素小 Clawd 把输入框上方当成自己的家（平时安静待着、偶尔散步冥想，你干活时它也会掏出小电脑敲字、思考、冒灯泡）。
 
 ## 安装（完整版）
 
@@ -21,7 +21,7 @@ Release 同时附带 `t3-claude.png`，仅供旧版 T3 或需要外部背景图�
 - 老 Claude 桌面版的暖纸色板（浅色 / 深色两套）
 - 对话与输入框使用 Anthropic Serif（字体已内嵌，无需安装），界面使用 Georgia
 - 复刻老版的输入框与发送按钮：打字时变成回车符号 ↵，悬停浮现陶土色
-- 输入框上方的像素小 Clawd：空闲时安静待机；Agent 开始工作时触发一次约 15 秒的响应式多路点巡逻，结束后回到右侧，约 180 秒内不重复；悬停原地招手，按下活动区撒花，按下发送时兴奋，中途还会张望和跳舞（脚步与位移同步，纯 CSS 实现）
+- 输入框上方的像素小 Clawd（收录原作全部 25 套动作，兼容 T3 Code 0.1.15+）：空闲时是低频彩蛋（12 分钟一轮：打招呼、散步哼歌、冥想举晨星、远足跑步跳舞、螃蟹步 + 草裙舞、想太多捂脸叹气，最后压轴跳一段街舞 + 撒花）；Agent 工作时立刻开工跳、掏出笔记本敲字，还会搬出复古台式机大干一场，穿插思考、头晕捂脸和灵光一闪（3 分钟一轮）；悬停上方活动区原地招手，按下撒花。脚步与位移逐帧同步，不滑行、不原地扭动，纯 CSS 实现
 - 发送 / steering / 排队 / 停止按钮统一为 Clawd 陶土色 `#d97757`
 
 ## 关于 Open VSX 精简版
@@ -44,7 +44,7 @@ MIT（主题代码）；Clawd 像素素材版权归 Anthropic 所有
 
 Brings back the warm feel of the **old Claude Code desktop app** to T3 Code.
 
-After Claude's redesign, many people missed the warm, paper-like experience of the original. This theme recreates it: warm paper palette, serif conversation text, a rounded composer, and a livelier pixel Clawd living above the input box (idling, looking around, thinking, dancing, waving, celebrating, and taking a responsive patrol).
+After Claude's redesign, many people missed the warm, paper-like experience of the original. This theme recreates it: warm paper palette, serif conversation text, a rounded composer, and a pixel Clawd that treats the strip above your input box as its home (mostly resting, occasionally strolling or meditating, and pulling out a tiny laptop to type, think, and get ideas while your agent works).
 
 ## Install (full version)
 
@@ -61,7 +61,7 @@ The release also includes `t3-claude.png` for older T3 builds or users who prefe
 - The old Claude desktop warm palette (light & dark)
 - Anthropic Serif for conversation and composer (embedded, no install needed), Georgia for the interface
 - The old-style composer and send button: a return symbol ↵ while typing, clay on hover
-- A pixel Clawd above the composer: quiet while idle, one roughly 15-second responsive multi-stop patrol when the agent starts working, then back to its home corner with roughly a 180-second cooldown; hover to wave, press to celebrate or react to send, with looking-around and dancing stops (synchronized frames and position, pure CSS)
+- A pixel Clawd above the composer with all 25 original Clawd's Quest animations (compatible with T3 Code 0.1.15+): an unhurried 12-minute idle cycle (wave, stroll & sway, meditate & catch a spark, trek & dance, crab-walk & hula, overthink & sigh, and a rare breakdance + confetti finale), plus a lively 3-minute working cycle while the agent runs (hop, laptop typing, retro desktop crunch, dizzy & facepalm, lightbulb idea); hover the lane to wave in place, press for confetti. Step-synced movement with no sliding or twisting, pure CSS
 - Send / steer / queue / stop buttons unified in Clawd clay `#d97757`
 
 ## Open VSX lite version
