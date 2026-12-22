@@ -16,6 +16,14 @@ Claude 改版之后，很多人怀念原来那种暖色调、纸一样质感的�
 
 Release 同时附带 `t3-claude.png`，仅供旧版 T3 或需要外部背景图的用户使用；当前版本不必安装它。
 
+### 🎄 圣诞限定版（T3–Claude · Christmas）
+
+想过节的话，从同页 Release 下载并导入 **`t3-claude-christmas.json`**，在主题列表里选择 **T3–Claude · Christmas** 即可，节后随时切回经典版：
+
+- 小 Clawd 全程戴上**圣诞帽**（白绒边 + 小绒球）和**红围巾**（起跳时围巾尾巴会翘起来）
+- 新增**堆雪人**彩蛋：小 Clawd 走过去滚雪球、堆底座、放身子，再跳起来安上脑袋和礼帽，然后站在雪人旁边跟它打招呼；堆好的雪人会留在输入框上方陪它干活
+- 输入框上方 80px 走廊里轻轻**飘雪**（不会飘进输入框或遮挡对话）
+
 ## 包含什么
 
 - 老 Claude 桌面版的暖纸色板（浅色 / 深色两套）
@@ -55,6 +63,14 @@ After Claude's redesign, many people missed the warm, paper-like experience of t
 3. Select **T3–Claude** in the theme list (if the Clawd doesn't show, switch themes or restart T3)
 
 The release also includes `t3-claude.png` for older T3 builds or users who prefer an external background file; it is not needed by the current package.
+
+### 🎄 Christmas edition (T3–Claude · Christmas)
+
+For the holidays, download and import **`t3-claude-christmas.json`** from the same release and pick **T3–Claude · Christmas** in your theme list (switch back anytime):
+
+- Clawd wears a **Santa hat** (fluffy white trim + pompom) and a **red scarf** whose tail lifts on jumps
+- New **snowman-building** easter egg: Clawd rolls a snowball, stacks the base and body, hops up to place the head and top hat, then stands beside the finished snowman to wave; the snowman stays on the lane while Clawd works
+- Gentle **falling snow** clipped to the 80px strip above the composer (never inside the input box or over messages)
 
 ## What's inside
 
