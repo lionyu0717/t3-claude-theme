@@ -20,9 +20,10 @@ Release 同时附带 `t3-claude.png`，仅供旧版 T3 或需要外部背景图�
 
 想过节的话，从同页 Release 下载并导入 **`t3-claude-christmas.json`**，在主题列表里选择 **T3–Claude · Christmas** 即可，节后随时切回经典版：
 
-- 小 Clawd 全程戴上**圣诞帽**（白绒边 + 小绒球）和**红围巾**（起跳时围巾尾巴会翘起来）
-- 新增**堆雪人**彩蛋：小 Clawd 走过去滚雪球、堆底座、放身子，再跳起来安上脑袋和礼帽，然后站在雪人旁边跟它打招呼；堆好的雪人会留在输入框上方陪它干活
-- 输入框上方 80px 走廊里轻轻**飘雪**（不会飘进输入框或遮挡对话）
+- **暖冬配色**：浅色是「冬日奶油 × 松雾绿 × 蔓越莓红」，深色是「暗夜冷杉 × 烛光米白 × 浆果红」
+- **重绘的圣诞装扮**：小 Clawd 戴上比例合适的**蔓越莓红圣诞帽**（暖奶油白帽檐 + 贴合帽尖的绒球）和**围脖**（只围脖子、不挡眼睛、不跨手臂，尾巴垂在胸前，起跳时轻轻飘起）
+- **堆雪人彩蛋**：小 Clawd 走过去滚雪球、堆底座、放身子，再跳起来安上脑袋和礼帽，然后站在雪人旁边跟它打招呼；堆好的雪人会留在输入框上方陪它干活（圣诞版用堆雪人替代晨星彩蛋，无飘雪干扰）
+- **全局圣诞细节**：侧边栏当前会话带蔓越莓红丝带、顶部标题栏有极细的红金绿渐变分割线、新会话标题前点缀金色小星星 ✦、用户气泡改为贺卡风描边、输入框聚焦带暖红光圈、发送按钮悬停轻轻上浮、开关与正文链接改为松绿、滚动条悬停变蔓越莓红
 
 ## 包含什么
 
@@ -68,9 +69,10 @@ The release also includes `t3-claude.png` for older T3 builds or users who prefe
 
 For the holidays, download and import **`t3-claude-christmas.json`** from the same release and pick **T3–Claude · Christmas** in your theme list (switch back anytime):
 
-- Clawd wears a **Santa hat** (fluffy white trim + pompom) and a **red scarf** whose tail lifts on jumps
-- New **snowman-building** easter egg: Clawd rolls a snowball, stacks the base and body, hops up to place the head and top hat, then stands beside the finished snowman to wave; the snowman stays on the lane while Clawd works
-- Gentle **falling snow** clipped to the 80px strip above the composer (never inside the input box or over messages)
+- **Cozy holiday palette:** winter cream + sage mist + cranberry (light), evergreen night + candlelight cream + berry coral (dark)
+- **Redrawn pixel outfit:** a well-proportioned cranberry **Santa hat** (warm cream brim + attached pompom) and a **neck muffler** that never covers Clawd's eyes or arms, with a chest-draped tail that lifts on jumps
+- **Snowman-building easter egg:** Clawd rolls a snowball, stacks the base and body, hops up to place the head and top hat, then stands beside the finished snowman to wave; the snowman stays on the lane while Clawd works (replaces the Spark cameo; no distracting falling snow)
+- **Festive UI details:** cranberry ribbon on the active sidebar thread, a subtle red-gold-pine hairline under the chat header, a gold ✦ on new-thread greetings, gift-card user bubbles, a warm focus ring on the composer, a gentle hover lift on the send button, pine-green switches & markdown links, and cranberry scrollbar hover
 
 ## What's inside
 
