@@ -21,16 +21,16 @@ Release 同时附带 `t3-claude.png`，仅供旧版 T3 或需要外部背景图�
 想过节的话，从同页 Release 下载并导入 **`t3-claude-christmas.json`**，在主题列表里选择 **T3–Claude · Christmas** 即可，节后随时切回经典版：
 
 - **暖冬配色**：浅色是「冬日奶油 × 松雾绿 × 蔓越莓红」，深色是「暗夜冷杉 × 烛光米白 × 浆果红」
-- **重绘的圣诞装扮**：小 Clawd 戴上比例合适的**蔓越莓红圣诞帽**（暖奶油白帽檐 + 贴合帽尖的绒球）和**围脖**（只围脖子、不挡眼睛、不跨手臂，尾巴垂在胸前，起跳时轻轻飘起）
-- **堆雪人彩蛋**：小 Clawd 走过去滚雪球、堆底座、放身子，再跳起来安上脑袋和礼帽，然后站在雪人旁边跟它打招呼；堆好的雪人会留在输入框上方陪它干活（圣诞版用堆雪人替代晨星彩蛋，无飘雪干扰）
-- **全局圣诞细节**：侧边栏当前会话带蔓越莓红丝带、顶部标题栏有极细的红金绿渐变分割线、新会话标题前点缀金色小星星 ✦、用户气泡改为贺卡风描边、输入框聚焦带暖红光圈、发送按钮悬停轻轻上浮、开关与正文链接改为松绿、滚动条悬停变蔓越莓红
+- **会跟着动的圣诞装扮**：正红圣诞帽 + 松绿围巾，随歪头、转身、下蹲一起变形；绒球和围巾有惯性，起跳下坠、落地回弹、跑步时向后飘，跳街舞时帽子会甩飞再接住
+- **圣诞小剧情**：空闲时偶尔装点圣诞树、拆礼物（蹦出姜饼人）、堆雪人，演完就收走，不长期遮挡对话；新建会话页则一直摆着整套布景
+- **界面装饰**：标题栏下的彩灯串（Agent 工作时点亮）、当前会话的拐杖糖条纹、消息气泡上的蝴蝶结、输入框角上的冬青、松绿色开关与链接。没有飘雪
 
 ## 包含什么
 
 - 老 Claude 桌面版的暖纸色板（浅色 / 深色两套）
 - 对话与输入框使用 Anthropic Serif（字体已内嵌，无需安装），界面使用 Georgia
 - 复刻老版的输入框与发送按钮：打字时变成回车符号 ↵，悬停浮现陶土色
-- 输入框上方的像素小 Clawd（收录原作全部 25 套动作，兼容 T3 Code 0.1.15+）：空闲时是低频彩蛋（12 分钟一轮：打招呼、散步哼歌、冥想举晨星、远足跑步跳舞、螃蟹步 + 草裙舞、想太多捂脸叹气，最后压轴跳一段街舞 + 撒花）；Agent 工作时立刻开工跳、掏出笔记本敲字，还会搬出复古台式机大干一场，穿插思考、头晕捂脸和灵光一闪（3 分钟一轮）；悬停上方活动区原地招手，按下撒花。脚步与位移逐帧同步，不滑行、不原地扭动，纯 CSS 实现
+- 输入框上方的像素小 Clawd（收录原作全部 25 套动作，兼容 T3 Code 0.1.15+）：空闲时是低频彩蛋（12 分钟一轮：打招呼、散步哼歌、冥想举晨星、远足跑步跳舞、螃蟹步 + 草裙舞、想太多捂脸叹气，最后压轴跳一段街舞 + 撒花）；Agent 工作时立刻开工跳、掏出笔记本敲字，还会搬出复古台式机大干一场，穿插思考、头晕捂脸和灵光一闪（3 分钟一轮）；悬停上方活动区原地招手，按下撒花。脚步与位移逐帧同步，纯 CSS 实现
 - 发送 / steering / 排队 / 停止按钮统一为 Clawd 陶土色 `#d97757`
 
 ## 关于 Open VSX 精简版
@@ -70,16 +70,16 @@ The release also includes `t3-claude.png` for older T3 builds or users who prefe
 For the holidays, download and import **`t3-claude-christmas.json`** from the same release and pick **T3–Claude · Christmas** in your theme list (switch back anytime):
 
 - **Cozy holiday palette:** winter cream + sage mist + cranberry (light), evergreen night + candlelight cream + berry coral (dark)
-- **Redrawn pixel outfit:** a well-proportioned cranberry **Santa hat** (warm cream brim + attached pompom) and a **neck muffler** that never covers Clawd's eyes or arms, with a chest-draped tail that lifts on jumps
-- **Snowman-building easter egg:** Clawd rolls a snowball, stacks the base and body, hops up to place the head and top hat, then stands beside the finished snowman to wave; the snowman stays on the lane while Clawd works (replaces the Spark cameo; no distracting falling snow)
-- **Festive UI details:** cranberry ribbon on the active sidebar thread, a subtle red-gold-pine hairline under the chat header, a gold ✦ on new-thread greetings, gift-card user bubbles, a warm focus ring on the composer, a gentle hover lift on the send button, pine-green switches & markdown links, and cranberry scrollbar hover
+- **An outfit that moves:** a red Santa hat and pine-green scarf that tilt, turn and squash with Clawd. The pompom and scarf tail have inertia: they lag on jumps, bounce on landings and stream back on runs, and the hat flies off during the breakdance and gets caught again
+- **Little holiday scenes:** now and then an idle Clawd decorates a tree, unwraps a gift (hello, gingerbread man) or builds a snowman, then clears it away so it doesn't sit on your conversation. The full scene stays up on the new-thread page
+- **Festive UI details:** fairy lights under the chat header that light up while an agent works, a candy-cane marker on the active thread, a bow on your messages, holly on the composer, pine-green switches and links. No falling snow
 
 ## What's inside
 
 - The old Claude desktop warm palette (light & dark)
 - Anthropic Serif for conversation and composer (embedded, no install needed), Georgia for the interface
 - The old-style composer and send button: a return symbol ↵ while typing, clay on hover
-- A pixel Clawd above the composer with all 25 original Clawd's Quest animations (compatible with T3 Code 0.1.15+): an unhurried 12-minute idle cycle (wave, stroll & sway, meditate & catch a spark, trek & dance, crab-walk & hula, overthink & sigh, and a rare breakdance + confetti finale), plus a lively 3-minute working cycle while the agent runs (hop, laptop typing, retro desktop crunch, dizzy & facepalm, lightbulb idea); hover the lane to wave in place, press for confetti. Step-synced movement with no sliding or twisting, pure CSS
+- A pixel Clawd above the composer with all 25 original Clawd's Quest animations (compatible with T3 Code 0.1.15+): an unhurried 12-minute idle cycle (wave, stroll & sway, meditate & catch a spark, trek & dance, crab-walk & hula, overthink & sigh, and a rare breakdance + confetti finale), plus a lively 3-minute working cycle while the agent runs (hop, laptop typing, retro desktop crunch, dizzy & facepalm, lightbulb idea); hover the lane to wave in place, press for confetti. Step-synced movement, pure CSS
 - Send / steer / queue / stop buttons unified in Clawd clay `#d97757`
 
 ## Open VSX lite version
