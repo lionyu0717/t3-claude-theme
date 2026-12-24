@@ -7,6 +7,7 @@ export const XMAS = {
   R: [200, 50, 60, 255], r: [150, 34, 47, 255],
   W: [255, 248, 236, 255], w: [212, 193, 168, 255], P: [240, 226, 203, 255],
   c: [217, 119, 87, 255],
+  K: [38, 34, 36, 255], Y: [232, 176, 74, 255],
   G: [47, 122, 85, 255], g: [31, 90, 63, 255],
 };
 
@@ -215,6 +216,34 @@ function drawScarf(put, m, grid, { psi = 0, flutter = null, centre = 0 }) {
   });
 }
 
+// Santa's outfit: a belted red coat over the lower body and a short white beard.
+// Both follow the head's sheared top line, like the scarf does.
+function drawSuit(put, m, grid) {
+  const at = (x, y) => (y < 0 || y >= grid.length ? '.' : grid[y][x] ?? '.');
+  const mid = Math.round((m.top.get(m.L + 7) + m.top.get(m.L + 8)) / 2);
+  const turned = (n) => (n >= 1 && n < 7 ? n : 0);
+  const left = turned(m.leftPanel), right = turned(m.rightPanel);
+  const shaded = (x) => x < m.L + left || x > m.R - right;
+  const shift = left >= 3 ? 1 : right >= 3 ? -1 : 0;
+  const face = Math.max(4, m.eyeBottom + 1 - mid);
+  const waist = Math.max(8, face + 3);
+  for (let x = m.L; x <= m.R; x += 1) for (let j = 0; j < 4; j += 1) {
+    const y = m.top.get(x) + waist + j, i = x - m.L - shift;
+    if (waist + j > 11 || !'cd'.includes(at(x, y))) continue;
+    const buckle = j === 1 && i >= 6 && i <= 9;
+    put(x, y, buckle ? 'Y' : j === 1 ? 'K' : j === 3 ? (shaded(x) ? 'w' : 'W') : shaded(x) ? 'r' : 'R');
+  }
+  // Beard: cheek to cheek, with a small mouth, tapering over the belt.
+  [[1, 14], [1, 14], [2, 13], [4, 11], [6, 9]].forEach(([a, b], j) => {
+    for (let i = a; i <= b; i += 1) {
+      const x = m.L + i + shift * 2, y = (m.top.get(x) ?? mid) + face + j;
+      if (x < m.L || x > m.R || face + j > 11 || !'cd'.includes(at(x, y))) continue;
+      if ((j === 0 && i >= 5 && i <= 10) || (j === 1 && (i === 7 || i === 8))) continue;
+      put(x, y, j === 4 || i === a || i === b ? 'w' : 'W');
+    }
+  });
+}
+
 // ---------------------------------------------------------------------------
 // Simulation. phi: hat tip angle (-1 hangs left, 0 upright, +1 hangs right).
 // psi: scarf tail swing. Both chase a drag target on an underdamped spring.
@@ -258,7 +287,8 @@ export function dress(raw, w, h, name, m, state, opts = {}) {
   if (name === 'Lightbulb' || name === 'Thinking') raiseProps(canvas, w, h, grid, name === 'Thinking' ? 8 : 6);
   const put = makePainter(canvas, w, h);
   if (!m) return canvas;
-  if (!opts.noScarf) drawScarf(put, m, grid, { psi: Math.round(state.psi), flutter: opts.flutter ?? null, centre: opts.centre ?? 0 });
+  if (opts.santa) { if (!opts.noScarf) drawSuit(put, m, grid); }
+  else if (!opts.noScarf) drawScarf(put, m, grid, { psi: Math.round(state.psi), flutter: opts.flutter ?? null, centre: opts.centre ?? 0 });
   if (opts.noHat) return canvas;
   const clay = (x, y) => 'cd'.includes(grid[y]?.[x] ?? '.');
   const both = [...m.arm].some(x => x < m.cx) && [...m.arm].some(x => x > m.cx);

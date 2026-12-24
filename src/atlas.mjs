@@ -107,5 +107,7 @@ export function encodeIndexedPng(width, height, rgba) {
 // under its near-identical neighbour, which halves the size of the PNG atlas.
 export function encodeWebp(width, height, rgba) {
   const script = 'import sys,io;from PIL import Image;b=io.BytesIO();Image.frombytes("RGBA",(int(sys.argv[1]),int(sys.argv[2])),sys.stdin.buffer.read()).save(b,"WEBP",lossless=True,quality=100,method=6);sys.stdout.buffer.write(b.getvalue())';
-  return execFileSync('python3', ['-c', script, String(width), String(height)], { input: Buffer.from(rgba), maxBuffer: 1 << 26 });
+  const run = () => execFileSync('python3', ['-c', script, String(width), String(height)], { input: Buffer.from(rgba), maxBuffer: 1 << 26, timeout: 20_000 });
+  // The pipe to Python has hung once; time out and try again instead of waiting forever.
+  try { return run(); } catch (error) { if (error.code !== 'ETIMEDOUT') throw error; return run(); }
 }

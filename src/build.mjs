@@ -48,6 +48,7 @@ const XMAS_DARK = {
 const targets = [
   { json: '../t3-claude.json', css: 'theme.css', png: '../t3-claude.png', name: 'T3–Claude' },
   { json: '../t3-claude-christmas.json', css: 'theme.christmas.css', png: 'clawd-christmas.webp', name: 'T3–Claude · Christmas', christmas: true },
+  { json: '../t3-claude-santa.json', css: 'theme.santa.css', png: 'clawd-santa.webp', name: 'T3–Claude · Santa', christmas: true },
 ];
 
 for (const target of targets) {
