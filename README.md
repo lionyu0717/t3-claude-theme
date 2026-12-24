@@ -33,6 +33,15 @@ Release 同时附带 `t3-claude.png`，仅供旧版 T3 或需要外部背景图�
 - 输入框上方的像素小 Clawd（收录原作全部 25 套动作，兼容 T3 Code 0.1.15+）：空闲时是低频彩蛋（12 分钟一轮：打招呼、散步哼歌、冥想举晨星、远足跑步跳舞、螃蟹步 + 草裙舞、想太多捂脸叹气，最后压轴跳一段街舞 + 撒花）；Agent 工作时立刻开工跳、掏出笔记本敲字，还会搬出复古台式机大干一场，穿插思考、头晕捂脸和灵光一闪（3 分钟一轮）；悬停上方活动区原地招手，按下撒花。脚步与位移逐帧同步，纯 CSS 实现
 - 发送 / steering / 排队 / 停止按钮统一为 Clawd 陶土色 `#d97757`
 
+## 从源码构建
+
+只想用主题的话不需要看这一节，直接下载 Release 里的 JSON 即可。源码在 `src/`：
+
+- **改样式或圣诞配色**：编辑 `src/theme.css`、`src/theme.christmas.css`（样式）或 `src/build.mjs`（圣诞配色），然后运行 `node src/build.mjs`，根目录的两个 JSON 会更新。只需要 Node。
+- **改动画、装扮或圣诞场景**：编辑 `src/build-clawd.mjs`、`src/xmas-rig.mjs`、`src/xmas-scene.mjs`，先运行 `node src/build-clawd.mjs`，再运行 `node src/build.mjs`。还需要带 Pillow 的 `python3`，以及 Clawd's Quest 的原始素材 `anims.json` 和 `game.pretty.js`。素材没有开源许可，本仓库不提供；放进 `src/reference/`，或用环境变量 `CLAWD_REFERENCE` 指定文件夹。
+
+`build-clawd.mjs` 会重写 `theme.css` 里 Clawd 那一段，并重新生成整个 `theme.christmas.css`；圣诞版的界面样式要长期保留，请改脚本里的 `xmasUiCss`。
+
 ## 关于 Open VSX 精简版
 
 `openvsx/` 里是**仅配色**的精简版（VS Code 扩展格式），方便在 T3 的 Settings → Appearance → 社区主题搜索里直接安装。受格式限制，它不含字体、输入框样式和小 Clawd——完整体验请使用上面的主题文件。
@@ -81,6 +90,15 @@ For the holidays, download and import **`t3-claude-christmas.json`** from the sa
 - The old-style composer and send button: a return symbol ↵ while typing, clay on hover
 - A pixel Clawd above the composer with all 25 original Clawd's Quest animations (compatible with T3 Code 0.1.15+): an unhurried 12-minute idle cycle (wave, stroll & sway, meditate & catch a spark, trek & dance, crab-walk & hula, overthink & sigh, and a rare breakdance + confetti finale), plus a lively 3-minute working cycle while the agent runs (hop, laptop typing, retro desktop crunch, dizzy & facepalm, lightbulb idea); hover the lane to wave in place, press for confetti. Step-synced movement, pure CSS
 - Send / steer / queue / stop buttons unified in Clawd clay `#d97757`
+
+## Building from source
+
+You don't need this to use the theme; just download the JSON from Releases. The source lives in `src/`:
+
+- **Styles or Christmas colors:** edit `src/theme.css`, `src/theme.christmas.css` or the palettes in `src/build.mjs`, then run `node src/build.mjs` to update both JSON files in the root. Node is all you need.
+- **Animations, outfit or holiday scenes:** edit `src/build-clawd.mjs`, `src/xmas-rig.mjs` or `src/xmas-scene.mjs`, then run `node src/build-clawd.mjs` followed by `node src/build.mjs`. This also needs `python3` with Pillow and the original Clawd's Quest files `anims.json` and `game.pretty.js`. They are not licensed for redistribution and are not included; put them in `src/reference/` or set `CLAWD_REFERENCE` to their folder.
+
+`build-clawd.mjs` rewrites the Clawd section of `theme.css` and regenerates `theme.christmas.css` entirely, so lasting changes to the Christmas UI belong in `xmasUiCss` inside the script.
 
 ## Open VSX lite version
 
