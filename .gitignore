@@ -1,0 +1,4 @@
+.DS_Store
+# Unlicensed original artwork and the generated preview stay local
+src/reference/
+src/clawd-preview.html
